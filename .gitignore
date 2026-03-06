@@ -1,0 +1,15 @@
+# data: 默认不上传全量数据
+data/*
+!data/sample/
+
+# jupyter
+.ipynb_checkpoints/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# system
+.DS_Store

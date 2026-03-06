@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+akshare
+selenium
+jieba
+tqdm
